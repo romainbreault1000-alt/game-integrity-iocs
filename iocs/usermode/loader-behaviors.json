@@ -1,0 +1,18 @@
+[
+  {
+    "id": "UM-001",
+    "type": "behavior",
+    "value": "VirtualProtect->RX without module load",
+    "family": "manual-mapper",
+    "confidence": "high",
+    "source_case": "RE-002"
+  },
+  {
+    "id": "UM-002",
+    "type": "import",
+    "value": "ntdll!NtMapViewOfSection",
+    "family": "manual-mapper",
+    "confidence": "medium",
+    "source_case": "RE-002"
+  }
+]

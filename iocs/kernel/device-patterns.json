@@ -1,0 +1,35 @@
+[
+  {
+    "id": "DRV-001",
+    "type": "device_name",
+    "value": "\\\\Device\\\\PrinterBypass",
+    "family": "spooler-research-path",
+    "confidence": "high",
+    "source_case": "CASE-004",
+    "note": "Lab driver name — monitor symlink creation"
+  },
+  {
+    "id": "MUT-001",
+    "type": "mutex",
+    "value": "Global\\\\{REDACTED-GUID}",
+    "family": "flat-protector-v3",
+    "confidence": "medium",
+    "source_case": "RE-001"
+  },
+  {
+    "id": "PIP-001",
+    "type": "pipe",
+    "value": "\\\\.\\pipe\\{REDACTED}",
+    "family": "flat-protector-v3",
+    "confidence": "medium",
+    "source_case": "RE-001"
+  },
+  {
+    "id": "IOC-IOCTL-800",
+    "type": "ioctl_pattern",
+    "value": "0x800:METHOD_BUFFERED:24",
+    "family": "silent-channel-lab",
+    "confidence": "high",
+    "source_case": "CASE-001"
+  }
+]
